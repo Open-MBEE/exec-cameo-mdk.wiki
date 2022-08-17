@@ -1,2 +1,2 @@
 
-MDK Documentation can be accessed [online](https://mdk.readthedocs.io/latest)!
+[MDK Documentation can be accessed on RTD](https://mdk.readthedocs.io/latest)!
